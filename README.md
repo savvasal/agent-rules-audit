@@ -2,7 +2,7 @@
 
 Empirical audit of **80** active, high-star public GitHub code repositories (`95,433–495,975` stars, pushed after `2026-06-01`) containing `AGENTS.md`, `CLAUDE.md`, or `.cursorrules` (audited `2026-12-11`).
 
-**Full write-up:** [2,500 Tokens Before Turn One: Auditing 80 AGENTS.md and CLAUDE.md Files](https://savvas.alexandrou.eu/2026/12/11/auditing-80-agent-instruction-files/?utm_source=github&utm_medium=readme&utm_campaign=agent-rules-audit)
+**Full write-up:** [Auditing 80 AGENTS.md and CLAUDE.md Files](https://savvas.alexandrou.eu/2026/12/13/auditing-80-agent-instruction-files/?utm_source=github&utm_medium=readme&utm_campaign=agent-rules-audit)
 
 ## Scope & Selection Criteria
 - **Source:** GitHub Repository Search API (`stars:>1000 pushed:>2026-06-01`, sorted by stars descending across 6 pages = `523` active code repositories).
