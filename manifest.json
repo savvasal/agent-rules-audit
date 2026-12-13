@@ -1,0 +1,2587 @@
+[
+  {
+    "full_name": "morluto/rea",
+    "slug": "morluto__rea",
+    "stars": 495975,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:31:10Z",
+    "html_url": "https://github.com/morluto/rea",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/cache-retention.yml",
+      ".github/workflows/ci-full-pr.yml",
+      ".github/workflows/ci-timings.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/codeql.yml",
+      ".github/workflows/ghidra-bridge-sources.yml",
+      ".github/workflows/mutation.yml",
+      ".github/workflows/nativeaot-fixtures.yml",
+      ".github/workflows/pages.yml",
+      ".github/workflows/pr-title.yml"
+    ],
+    "linter_configs": [
+      ".husky",
+      "Makefile",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": true,
+    "total_repo_files": 10570
+  },
+  {
+    "full_name": "openclaw/openclaw",
+    "slug": "openclaw__openclaw",
+    "stars": 395999,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:28:24Z",
+    "html_url": "https://github.com/openclaw/openclaw",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/android-emulator-diagnostic.yml",
+      ".github/workflows/android-release-e2e.yml",
+      ".github/workflows/android-release.yml",
+      ".github/workflows/android-store-release.yml",
+      ".github/workflows/aot-artifacts.yml",
+      ".github/workflows/apple-node-native.yml",
+      ".github/workflows/authorized-beta-focused-validation.yml",
+      ".github/workflows/auto-response.yml",
+      ".github/workflows/browser-mcp-contract.yml",
+      ".github/workflows/ci-android-focused-testbox.yml"
+    ],
+    "linter_configs": [
+      ".pre-commit-config.yaml",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": true,
+    "has_husky": false,
+    "total_repo_files": 69167
+  },
+  {
+    "full_name": "mattpocock/skills",
+    "slug": "mattpocock__skills",
+    "stars": 344594,
+    "language": "Shell",
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T09:16:14Z",
+    "html_url": "https://github.com/mattpocock/skills",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/check.yml",
+      ".github/workflows/needs-info.yml",
+      ".github/workflows/release.yml",
+      ".github/workflows/triage-label.yml"
+    ],
+    "linter_configs": [
+      "package.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 227
+  },
+  {
+    "full_name": "obra/superpowers",
+    "slug": "obra__superpowers",
+    "stars": 336102,
+    "language": "Shell",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T00:51:00Z",
+    "html_url": "https://github.com/obra/superpowers",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [],
+    "linter_configs": [
+      ".pre-commit-config.yaml",
+      "package.json"
+    ],
+    "has_precommit": true,
+    "has_husky": false,
+    "total_repo_files": 236
+  },
+  {
+    "full_name": "affaan-m/ECC",
+    "slug": "affaan-m__ECC",
+    "stars": 320989,
+    "language": "JavaScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T04:25:46Z",
+    "html_url": "https://github.com/affaan-m/ECC",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 39,
+    "workflow_files": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/discussion-announce.yml",
+      ".github/workflows/generator-generic-ossf-slsa3-publish.yml",
+      ".github/workflows/issue-submission-guard.yml",
+      ".github/workflows/maintenance.yml",
+      ".github/workflows/monthly-metrics.yml",
+      ".github/workflows/npmscan.yml",
+      ".github/workflows/pr-burst-guard.yml",
+      ".github/workflows/release-announce.yml",
+      ".github/workflows/release.yml"
+    ],
+    "linter_configs": [
+      "eslint.config.js",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 4951
+  },
+  {
+    "full_name": "deepseek-ai/deepseek-harness",
+    "slug": "deepseek-ai__deepseek-harness",
+    "stars": 293288,
+    "language": "TypeScript",
+    "default_branch": "master",
+    "pushed_at": "2026-12-05T14:05:59Z",
+    "html_url": "https://github.com/deepseek-ai/deepseek-harness",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/build-exe-for-python-sdk.yml",
+      ".github/workflows/build-exe-for-ssh-helper.yml",
+      ".github/workflows/build-preview-cloudflare.yml",
+      ".github/workflows/ci-master.yml",
+      ".github/workflows/ci-python.yml",
+      ".github/workflows/ci-windows.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/cua-helper-package-macos.yml",
+      ".github/workflows/cua-helper-package-windows.yml",
+      ".github/workflows/desktop-publish.yml"
+    ],
+    "linter_configs": [
+      "Makefile",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 25279
+  },
+  {
+    "full_name": "NousResearch/hermes-agent",
+    "slug": "NousResearch__hermes-agent",
+    "stars": 270388,
+    "language": "Python",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:26:45Z",
+    "html_url": "https://github.com/NousResearch/hermes-agent",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/archive-inputs.yml",
+      ".github/workflows/bootstrap-installer-build.yml",
+      ".github/workflows/bootstrap-installer.yml",
+      ".github/workflows/canary-e2e.yml",
+      ".github/workflows/canary-release.yml",
+      ".github/workflows/catalog-core-imports.yml",
+      ".github/workflows/catalog-dead-repos.yml",
+      ".github/workflows/catalog-tests.yml",
+      ".github/workflows/ci-review-comment.yml",
+      ".github/workflows/ci.yaml"
+    ],
+    "linter_configs": [
+      "Makefile",
+      "package.json",
+      "pyproject.toml",
+      "ruff.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 30783
+  },
+  {
+    "full_name": "torvalds/linux",
+    "slug": "torvalds__linux",
+    "stars": 257735,
+    "language": "C",
+    "default_branch": "master",
+    "pushed_at": "2026-12-11T02:35:45Z",
+    "html_url": "https://github.com/torvalds/linux",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [],
+    "linter_configs": [
+      ".clippy.toml",
+      "Makefile",
+      "mypy.ini",
+      "pyproject.toml",
+      "ruff.toml"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 97399
+  },
+  {
+    "full_name": "react/react",
+    "slug": "react__react",
+    "stars": 252516,
+    "language": "JavaScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T04:56:50Z",
+    "html_url": "https://github.com/react/react",
+    "instruction_files": [
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/compiler_discord_notify.yml",
+      ".github/workflows/compiler_playground.yml",
+      ".github/workflows/compiler_prereleases.yml",
+      ".github/workflows/compiler_prereleases_manual.yml",
+      ".github/workflows/compiler_prereleases_nightly.yml",
+      ".github/workflows/compiler_rust.yml",
+      ".github/workflows/compiler_rust_publish.yml",
+      ".github/workflows/compiler_rust_version.yml",
+      ".github/workflows/compiler_typescript.yml",
+      ".github/workflows/devtools_cdt_mcp_publish.yml"
+    ],
+    "linter_configs": [
+      ".eslintrc.js",
+      ".eslintrc.json",
+      "eslint.config.ts",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 7311
+  },
+  {
+    "full_name": "anomalyco/opencode",
+    "slug": "anomalyco__opencode",
+    "stars": 232368,
+    "language": "TypeScript",
+    "default_branch": "dev",
+    "pushed_at": "2026-12-11T06:30:03Z",
+    "html_url": "https://github.com/anomalyco/opencode",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/backfill-blockmaps.yml",
+      ".github/workflows/bot-nix-hashes.yml",
+      ".github/workflows/check-bot-scope.yml",
+      ".github/workflows/check-cli-rs.yml",
+      ".github/workflows/check-docs.yml",
+      ".github/workflows/check-nix.yml",
+      ".github/workflows/check-process-daemon.yml",
+      ".github/workflows/check-test.yml",
+      ".github/workflows/check.yml",
+      ".github/workflows/deploy-files.yml"
+    ],
+    "linter_configs": [
+      ".husky",
+      "clippy.toml",
+      "eslint.config.mjs",
+      "package.json",
+      "rustfmt.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": true,
+    "total_repo_files": 16215
+  },
+  {
+    "full_name": "TheAlgorithms/Python",
+    "slug": "TheAlgorithms__Python",
+    "stars": 226750,
+    "language": "Python",
+    "default_branch": "master",
+    "pushed_at": "2026-12-08T10:48:34Z",
+    "html_url": "https://github.com/TheAlgorithms/Python",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/build.yml",
+      ".github/workflows/devcontainer_ci.yml",
+      ".github/workflows/directory_writer.yml",
+      ".github/workflows/hacktoberfest_prep.yml",
+      ".github/workflows/project_euler.yml",
+      ".github/workflows/ruff.yml",
+      ".github/workflows/sphinx.yml",
+      ".github/workflows/ty.yml"
+    ],
+    "linter_configs": [
+      ".pre-commit-config.yaml",
+      "pyproject.toml"
+    ],
+    "has_precommit": true,
+    "has_husky": false,
+    "total_repo_files": 1737
+  },
+  {
+    "full_name": "firecrawl/firecrawl",
+    "slug": "firecrawl__firecrawl",
+    "stars": 219141,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T22:29:24Z",
+    "html_url": "https://github.com/firecrawl/firecrawl",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/deploy-go-service.yaml",
+      ".github/workflows/deploy-image-staging.yml",
+      ".github/workflows/deploy-image.yml",
+      ".github/workflows/deploy-nuq-postgres.yml",
+      ".github/workflows/deploy-playwright.yml",
+      ".github/workflows/docker-build.yml",
+      ".github/workflows/eval-prod.yml",
+      ".github/workflows/ghcr-clean.yml",
+      ".github/workflows/native-rust.yml",
+      ".github/workflows/npm-audit-claude-remediation.yml"
+    ],
+    "linter_configs": [
+      "Makefile",
+      "package.json",
+      "pyproject.toml",
+      "rustfmt.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 1568
+  },
+  {
+    "full_name": "n8n-io/n8n",
+    "slug": "n8n-io__n8n",
+    "stars": 213798,
+    "language": "TypeScript",
+    "default_branch": "master",
+    "pushed_at": "2026-12-11T06:31:09Z",
+    "html_url": "https://github.com/n8n-io/n8n",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/backport.yml",
+      ".github/workflows/build-base-image.yml",
+      ".github/workflows/build-benchmark-image.yml",
+      ".github/workflows/build-node-pc-image.yml",
+      ".github/workflows/build-windows.yml",
+      ".github/workflows/ci-check-pr-title.yml",
+      ".github/workflows/ci-check-release-from-fork.yml",
+      ".github/workflows/ci-cla-check.yml",
+      ".github/workflows/ci-docs-backend.yml",
+      ".github/workflows/ci-instance-ai-evals.yml"
+    ],
+    "linter_configs": [
+      "biome.jsonc",
+      "eslint.config.mjs",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 38527
+  },
+  {
+    "full_name": "DietrichGebert/ponytail",
+    "slug": "DietrichGebert__ponytail",
+    "stars": 208666,
+    "language": "JavaScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T01:04:04Z",
+    "html_url": "https://github.com/DietrichGebert/ponytail",
+    "instruction_files": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 1,
+    "workflow_files": [
+      ".github/workflows/publish.yml",
+      ".github/workflows/test.yml"
+    ],
+    "linter_configs": [
+      "package.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 226
+  },
+  {
+    "full_name": "microsoft/vscode",
+    "slug": "microsoft__vscode",
+    "stars": 195595,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T05:20:47Z",
+    "html_url": "https://github.com/microsoft/vscode",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [],
+    "linter_configs": [],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 0
+  },
+  {
+    "full_name": "ultraworkers/claw-code",
+    "slug": "ultraworkers__claw-code",
+    "stars": 194626,
+    "language": "Rust",
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T09:00:59Z",
+    "html_url": "https://github.com/ultraworkers/claw-code",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/release.yml",
+      ".github/workflows/rust-ci.yml",
+      ".github/workflows/rust.yml"
+    ],
+    "linter_configs": [],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 432
+  },
+  {
+    "full_name": "ohmyzsh/ohmyzsh",
+    "slug": "ohmyzsh__ohmyzsh",
+    "stars": 191222,
+    "language": "Shell",
+    "default_branch": "master",
+    "pushed_at": "2026-12-10T19:52:18Z",
+    "html_url": "https://github.com/ohmyzsh/ohmyzsh",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/dependencies.yml",
+      ".github/workflows/installer.yml",
+      ".github/workflows/lint.yml",
+      ".github/workflows/main.yml",
+      ".github/workflows/project.yml",
+      ".github/workflows/scorecard.yml"
+    ],
+    "linter_configs": [
+      "Makefile",
+      "package.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 1234
+  },
+  {
+    "full_name": "ollama/ollama",
+    "slug": "ollama__ollama",
+    "stars": 189894,
+    "language": "Go",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T04:59:38Z",
+    "html_url": "https://github.com/ollama/ollama",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/latest.yaml",
+      ".github/workflows/pr-agent.yaml",
+      ".github/workflows/release.yaml",
+      ".github/workflows/review-gate.yaml",
+      ".github/workflows/test-install.yaml",
+      ".github/workflows/test-llamacpp-update.yaml",
+      ".github/workflows/test-tokenizer.yaml",
+      ".github/workflows/test-xgrammar.yaml",
+      ".github/workflows/test.yaml"
+    ],
+    "linter_configs": [
+      ".golangci.yaml",
+      "eslint.config.js",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 1928
+  },
+  {
+    "full_name": "Significant-Gravitas/AutoGPT",
+    "slug": "Significant-Gravitas__AutoGPT",
+    "stars": 188435,
+    "language": "Python",
+    "default_branch": "master",
+    "pushed_at": "2026-12-11T06:18:53Z",
+    "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/batch-command-handler.yml",
+      ".github/workflows/batch-command-listener.yml",
+      ".github/workflows/batch-reconcile.yml",
+      ".github/workflows/cla-label-sync.yml",
+      ".github/workflows/classic-autogpt-ci.yml",
+      ".github/workflows/classic-autogpt-docker-cache-clean.yml",
+      ".github/workflows/classic-autogpt-docker-ci.yml",
+      ".github/workflows/classic-autogpt-docker-release.yml",
+      ".github/workflows/classic-autogpts-ci.yml",
+      ".github/workflows/classic-benchmark-ci.yml"
+    ],
+    "linter_configs": [
+      ".eslintrc.json",
+      ".flake8",
+      ".pre-commit-config.yaml",
+      "Makefile",
+      "eslint.config.js",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": true,
+    "has_husky": false,
+    "total_repo_files": 14526
+  },
+  {
+    "full_name": "twbs/bootstrap",
+    "slug": "twbs__bootstrap",
+    "stars": 175185,
+    "language": "JavaScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T05:54:03Z",
+    "html_url": "https://github.com/twbs/bootstrap",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/bundlewatch.yml",
+      ".github/workflows/calibreapp-image-actions.yml",
+      ".github/workflows/codeql.yml",
+      ".github/workflows/cspell.yml",
+      ".github/workflows/css.yml",
+      ".github/workflows/docs-deploy.yml",
+      ".github/workflows/docs.yml",
+      ".github/workflows/issue-close-require.yml",
+      ".github/workflows/issue-labeled.yml",
+      ".github/workflows/js.yml"
+    ],
+    "linter_configs": [
+      "eslint.config.js",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 1015
+  },
+  {
+    "full_name": "stablyai/orca",
+    "slug": "stablyai__orca",
+    "stars": 173806,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:28:33Z",
+    "html_url": "https://github.com/stablyai/orca",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/adhoc-mac-build.yml",
+      ".github/workflows/agent-state-rules-publish.yml",
+      ".github/workflows/bot-app-catalog-smoke.yml",
+      ".github/workflows/ci-branch-cache-sweep.yml",
+      ".github/workflows/ci-cache-warmup-platform-jobs.yml",
+      ".github/workflows/ci-cache-warmup-platforms.yml",
+      ".github/workflows/ci-cache-warmup.yml",
+      ".github/workflows/ci-runner-demand.yml",
+      ".github/workflows/ci-xterm-cache.yml",
+      ".github/workflows/cloud-verify.yml"
+    ],
+    "linter_configs": [
+      ".husky",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": true,
+    "total_repo_files": 45021
+  },
+  {
+    "full_name": "huggingface/transformers",
+    "slug": "huggingface__transformers",
+    "stars": 169781,
+    "language": "Python",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T02:57:20Z",
+    "html_url": "https://github.com/huggingface/transformers",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/add-model-like.yml",
+      ".github/workflows/ai-review.yml",
+      ".github/workflows/anti-slop.yml",
+      ".github/workflows/build-ci-docker-images.yml",
+      ".github/workflows/build-docker-images.yml",
+      ".github/workflows/build-nightly-ci-docker-images.yml",
+      ".github/workflows/build-past-ci-docker-images.yml",
+      ".github/workflows/build_documentation.yml",
+      ".github/workflows/build_pr_documentation.yml",
+      ".github/workflows/check-workflow-permissions.yml"
+    ],
+    "linter_configs": [
+      "Makefile",
+      "pyproject.toml"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 6424
+  },
+  {
+    "full_name": "clash-verge-rev/clash-verge-rev",
+    "slug": "clash-verge-rev__clash-verge-rev",
+    "stars": 163684,
+    "language": "TypeScript",
+    "default_branch": "dev",
+    "pushed_at": "2026-12-11T05:11:39Z",
+    "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/ai-slop-gate.yml",
+      ".github/workflows/autobuild-check-test.yml",
+      ".github/workflows/autobuild.yml",
+      ".github/workflows/backend-guardrails.yml",
+      ".github/workflows/cargo-audit.yml",
+      ".github/workflows/check-commit-needs-build.yml",
+      ".github/workflows/clean-old-assets.yml",
+      ".github/workflows/contract-parity.yml",
+      ".github/workflows/copilot-setup-steps.yml",
+      ".github/workflows/cross_check.yaml"
+    ],
+    "linter_configs": [
+      ".clippy.toml",
+      ".husky",
+      "biome.json",
+      "eslint.config.ts",
+      "package.json",
+      "rustfmt.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": true,
+    "total_repo_files": 808
+  },
+  {
+    "full_name": "langgenius/dify",
+    "slug": "langgenius__dify",
+    "stars": 162822,
+    "language": "Python",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:23:47Z",
+    "html_url": "https://github.com/langgenius/dify",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/accessibility-e2e.yml",
+      ".github/workflows/api-tests.yml",
+      ".github/workflows/autofix.yml",
+      ".github/workflows/build-push.yml",
+      ".github/workflows/cli-e2e.yml",
+      ".github/workflows/cli-edge.yml",
+      ".github/workflows/cli-release.yml",
+      ".github/workflows/cli-smoke.yml",
+      ".github/workflows/cli-tests.yml",
+      ".github/workflows/db-compatibility-matrix.yml"
+    ],
+    "linter_configs": [
+      ".ruff.toml",
+      "Makefile",
+      "eslint.config.mjs",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 19303
+  },
+  {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "slug": "nextlevelbuilder__ui-ux-pro-max-skill",
+    "stars": 162286,
+    "language": "Python",
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T07:06:18Z",
+    "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/bump-versions.yml",
+      ".github/workflows/check-asset-sync.yml",
+      ".github/workflows/refresh-catalogs.yml",
+      ".github/workflows/release.yml",
+      ".github/workflows/smoke-stacks.yml",
+      ".github/workflows/tests.yml"
+    ],
+    "linter_configs": [
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 792
+  },
+  {
+    "full_name": "Graphify-Labs/graphify",
+    "slug": "Graphify-Labs__graphify",
+    "stars": 159613,
+    "language": "Python",
+    "default_branch": "v8",
+    "pushed_at": "2026-12-09T01:27:19Z",
+    "html_url": "https://github.com/Graphify-Labs/graphify",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/pr-management.yml",
+      ".github/workflows/publish.yml",
+      ".github/workflows/release-graph.yml",
+      ".github/workflows/welcome.yml"
+    ],
+    "linter_configs": [
+      ".pre-commit-config.yaml",
+      "package.json",
+      "pyproject.toml"
+    ],
+    "has_precommit": true,
+    "has_husky": false,
+    "total_repo_files": 1428
+  },
+  {
+    "full_name": "anthropics/claude-code",
+    "slug": "anthropics__claude-code",
+    "stars": 158923,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T01:45:08Z",
+    "html_url": "https://github.com/anthropics/claude-code",
+    "instruction_files": [
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/auto-close-duplicates.yml",
+      ".github/workflows/backfill-duplicate-comments.yml",
+      ".github/workflows/claude-dedupe-issues.yml",
+      ".github/workflows/claude-issue-triage.yml",
+      ".github/workflows/claude.yml",
+      ".github/workflows/hide-malware-comments.yml",
+      ".github/workflows/issue-lifecycle-comment.yml",
+      ".github/workflows/issue-opened-dispatch.yml",
+      ".github/workflows/lock-closed-issues.yml",
+      ".github/workflows/log-issue-events.yml"
+    ],
+    "linter_configs": [
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 3461
+  },
+  {
+    "full_name": "langflow-ai/langflow",
+    "slug": "langflow-ai__langflow",
+    "stars": 157223,
+    "language": "Python",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T00:28:38Z",
+    "html_url": "https://github.com/langflow-ai/langflow",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 1,
+    "workflow_files": [
+      ".github/workflows/a11y-scan.yml",
+      ".github/workflows/a11y-unit-tests.yml",
+      ".github/workflows/add-labels.yml",
+      ".github/workflows/backend-unit-tests.yml",
+      ".github/workflows/ci-scripts-test.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/codeql.yml",
+      ".github/workflows/community-label.yml",
+      ".github/workflows/component-compatibility.yml",
+      ".github/workflows/conventional-labels-on-validation.yml"
+    ],
+    "linter_configs": [
+      ".eslintrc.json",
+      ".pre-commit-config.yaml",
+      "Makefile",
+      "biome.json",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": true,
+    "has_husky": false,
+    "total_repo_files": 13338
+  },
+  {
+    "full_name": "github/spec-kit",
+    "slug": "github__spec-kit",
+    "stars": 155017,
+    "language": "Python",
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T21:53:35Z",
+    "html_url": "https://github.com/github/spec-kit",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/add-community-bundle.lock.yml",
+      ".github/workflows/add-community-extension.lock.yml",
+      ".github/workflows/add-community-preset.lock.yml",
+      ".github/workflows/add-community-workflow-step.lock.yml",
+      ".github/workflows/bug-assess.lock.yml",
+      ".github/workflows/bug-fix.lock.yml",
+      ".github/workflows/bug-test.lock.yml",
+      ".github/workflows/catalog-assign.yml",
+      ".github/workflows/codeql.yml",
+      ".github/workflows/docs.yml"
+    ],
+    "linter_configs": [
+      ".pre-commit-config.yaml",
+      "pyproject.toml"
+    ],
+    "has_precommit": true,
+    "has_husky": false,
+    "total_repo_files": 1099
+  },
+  {
+    "full_name": "Comfy-Org/ComfyUI",
+    "slug": "Comfy-Org__ComfyUI",
+    "stars": 150834,
+    "language": "Python",
+    "default_branch": "master",
+    "pushed_at": "2026-12-11T06:25:51Z",
+    "html_url": "https://github.com/Comfy-Org/ComfyUI",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/api-node-template.yml",
+      ".github/workflows/backport_release.yaml",
+      ".github/workflows/check-ai-co-authors.yml",
+      ".github/workflows/check-line-endings.yml",
+      ".github/workflows/ci-cursor-review.yml",
+      ".github/workflows/cla.yml",
+      ".github/workflows/detect-unreviewed-merge.yml",
+      ".github/workflows/notify-on-merge.yml",
+      ".github/workflows/openapi-lint.yml",
+      ".github/workflows/pullrequest-ci-run.yml"
+    ],
+    "linter_configs": [
+      "pyproject.toml"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 1388
+  },
+  {
+    "full_name": "langchain-ai/langchain",
+    "slug": "langchain-ai__langchain",
+    "stars": 150633,
+    "language": "Python",
+    "default_branch": "master",
+    "pushed_at": "2026-12-11T00:09:58Z",
+    "html_url": "https://github.com/langchain-ai/langchain",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/_compile_integration_test.yml",
+      ".github/workflows/_lint.yml",
+      ".github/workflows/_refresh_model_profiles.yml",
+      ".github/workflows/_release.yml",
+      ".github/workflows/_test.yml",
+      ".github/workflows/_test_pydantic.yml",
+      ".github/workflows/_test_vcr.yml",
+      ".github/workflows/auto-label-by-package.yml",
+      ".github/workflows/block_fork_main_prs.yml",
+      ".github/workflows/bump_uv_pin.yml"
+    ],
+    "linter_configs": [
+      ".flake8",
+      ".pre-commit-config.yaml",
+      "Makefile",
+      "pyproject.toml"
+    ],
+    "has_precommit": true,
+    "has_husky": false,
+    "total_repo_files": 3325
+  },
+  {
+    "full_name": "vercel/next.js",
+    "slug": "vercel__next.js",
+    "stars": 144060,
+    "language": "JavaScript",
+    "default_branch": "canary",
+    "pushed_at": "2026-12-11T06:28:03Z",
+    "html_url": "https://github.com/vercel/next.js",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/build_and_deploy.yml",
+      ".github/workflows/build_and_test.yml",
+      ".github/workflows/build_reusable.yml",
+      ".github/workflows/create_release_branch.yml",
+      ".github/workflows/delete_release_branch.yml",
+      ".github/workflows/integration_tests_reusable.yml",
+      ".github/workflows/issue_lock.yml",
+      ".github/workflows/issue_reopen.yml",
+      ".github/workflows/next-maintainer-auto-close.yml",
+      ".github/workflows/next-upgrade-evals.yml"
+    ],
+    "linter_configs": [
+      ".eslintrc",
+      ".eslintrc.json",
+      ".husky",
+      "Makefile",
+      "biome.json",
+      "eslint.config.mjs",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": true,
+    "total_repo_files": 36789
+  },
+  {
+    "full_name": "garrytan/gstack",
+    "slug": "garrytan__gstack",
+    "stars": 143461,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:18:45Z",
+    "html_url": "https://github.com/garrytan/gstack",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/actionlint.yml",
+      ".github/workflows/arm-setup-smoke.yml",
+      ".github/workflows/ci-audit-weekly.yml",
+      ".github/workflows/codex-hooks.yml",
+      ".github/workflows/dependency-review.yml",
+      ".github/workflows/eval-sweep.yml",
+      ".github/workflows/evals-main-backstop.yml",
+      ".github/workflows/evals-marathon.yml",
+      ".github/workflows/evals-periodic.yml",
+      ".github/workflows/evals.yml"
+    ],
+    "linter_configs": [
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 5748
+  },
+  {
+    "full_name": "microsoft/PowerToys",
+    "slug": "microsoft__PowerToys",
+    "stars": 142077,
+    "language": "C",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:26:45Z",
+    "html_url": "https://github.com/microsoft/PowerToys",
+    "instruction_files": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/dedupe-digest.yml",
+      ".github/workflows/dependency-review.yml",
+      ".github/workflows/issue-triage.lock.yml",
+      ".github/workflows/manual-batch-issue-deduplication.yml",
+      ".github/workflows/msstore-submissions.yml",
+      ".github/workflows/package-submissions.yml",
+      ".github/workflows/pr-intake.yml",
+      ".github/workflows/regenerate-devdocs-website.yml",
+      ".github/workflows/spelling2.yml",
+      ".github/workflows/telemetry-pr-check.yml"
+    ],
+    "linter_configs": [
+      "package.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 10017
+  },
+  {
+    "full_name": "ggml-org/llama.cpp",
+    "slug": "ggml-org__llama.cpp",
+    "stars": 138695,
+    "language": "C++",
+    "default_branch": "master",
+    "pushed_at": "2026-12-11T06:06:29Z",
+    "html_url": "https://github.com/ggml-org/llama.cpp",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/ai-issues.yml",
+      ".github/workflows/behavior-check.yml",
+      ".github/workflows/build-3rd-party.yml",
+      ".github/workflows/build-and-test-snapdragon.yml",
+      ".github/workflows/build-android.yml",
+      ".github/workflows/build-apple-daily.yml",
+      ".github/workflows/build-apple.yml",
+      ".github/workflows/build-cache.yml",
+      ".github/workflows/build-cann.yml",
+      ".github/workflows/build-cpu.yml"
+    ],
+    "linter_configs": [
+      ".flake8",
+      ".pre-commit-config.yaml",
+      "Makefile",
+      "eslint.config.js",
+      "mypy.ini",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": true,
+    "has_husky": false,
+    "total_repo_files": 5115
+  },
+  {
+    "full_name": "excalidraw/excalidraw",
+    "slug": "excalidraw__excalidraw",
+    "stars": 137230,
+    "language": "TypeScript",
+    "default_branch": "master",
+    "pushed_at": "2026-12-10T21:27:16Z",
+    "html_url": "https://github.com/excalidraw/excalidraw",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/autorelease-excalidraw.yml",
+      ".github/workflows/build-docker.yml",
+      ".github/workflows/cancel.yml",
+      ".github/workflows/lint.yml",
+      ".github/workflows/locales-coverage.yml",
+      ".github/workflows/publish-docker.yml",
+      ".github/workflows/semantic-pr-title.yml",
+      ".github/workflows/sentry-production.yml",
+      ".github/workflows/size-limit.yml",
+      ".github/workflows/stats.yml"
+    ],
+    "linter_configs": [
+      ".eslintrc.json",
+      ".husky",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": true,
+    "total_repo_files": 1455
+  },
+  {
+    "full_name": "rustdesk/rustdesk",
+    "slug": "rustdesk__rustdesk",
+    "stars": 134557,
+    "language": "Rust",
+    "default_branch": "master",
+    "pushed_at": "2026-12-11T04:49:18Z",
+    "html_url": "https://github.com/rustdesk/rustdesk",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/bridge.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/clear-cache.yml",
+      ".github/workflows/fdroid.yml",
+      ".github/workflows/flutter-build.yml",
+      ".github/workflows/flutter-ci.yml",
+      ".github/workflows/flutter-nightly.yml",
+      ".github/workflows/flutter-tag.yml",
+      ".github/workflows/playground.yml",
+      ".github/workflows/pr-evidence-check.yml"
+    ],
+    "linter_configs": [
+      "rustfmt.toml"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 1138
+  },
+  {
+    "full_name": "kubernetes/kubernetes",
+    "slug": "kubernetes__kubernetes",
+    "stars": 128949,
+    "language": "Go",
+    "default_branch": "master",
+    "pushed_at": "2026-12-10T05:33:14Z",
+    "html_url": "https://github.com/kubernetes/kubernetes",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [],
+    "linter_configs": [
+      ".golangci.yaml",
+      ".golangci.yml",
+      "Makefile"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 32119
+  },
+  {
+    "full_name": "react/react-native",
+    "slug": "react__react-native",
+    "stars": 127090,
+    "language": "C++",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T04:43:38Z",
+    "html_url": "https://github.com/react/react-native",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/analyze-pr.yml",
+      ".github/workflows/api-changes.yml",
+      ".github/workflows/autorebase.yml",
+      ".github/workflows/build-android-templateapp.yml",
+      ".github/workflows/build-ios-templateapp.yml",
+      ".github/workflows/bump-podfile-lock.yml",
+      ".github/workflows/cache-reaper.yml",
+      ".github/workflows/check-for-reproducer.yml",
+      ".github/workflows/close-pr.yml",
+      ".github/workflows/create-draft-release.yml"
+    ],
+    "linter_configs": [
+      ".eslintrc",
+      ".eslintrc.js",
+      ".eslintrc.json",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 8529
+  },
+  {
+    "full_name": "earendil-works/pi",
+    "slug": "earendil-works__pi",
+    "stars": 126665,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T03:32:17Z",
+    "html_url": "https://github.com/earendil-works/pi",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/approve-contributor.yml",
+      ".github/workflows/build-binaries.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/env-daemons.yml",
+      ".github/workflows/env.yml",
+      ".github/workflows/issue-analysis.yml",
+      ".github/workflows/issue-gate.yml",
+      ".github/workflows/issue-triage-labels.yml",
+      ".github/workflows/nix.yml",
+      ".github/workflows/npm-audit.yml"
+    ],
+    "linter_configs": [
+      ".husky",
+      "Makefile",
+      "biome.json",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": true,
+    "total_repo_files": 7384
+  },
+  {
+    "full_name": "JuliusBrussee/caveman",
+    "slug": "JuliusBrussee__caveman",
+    "stars": 126087,
+    "language": "Go",
+    "default_branch": "main",
+    "pushed_at": "2026-12-08T21:35:11Z",
+    "html_url": "https://github.com/JuliusBrussee/caveman",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/agent-conformance.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/codeql.yml",
+      ".github/workflows/docs-links.yml",
+      ".github/workflows/engine-ci.yml",
+      ".github/workflows/middleware-canary.yml",
+      ".github/workflows/middleware-conformance.yml",
+      ".github/workflows/middleware-python.yml",
+      ".github/workflows/profiles.yml",
+      ".github/workflows/provider-catalog.yml"
+    ],
+    "linter_configs": [
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 1950
+  },
+  {
+    "full_name": "debpalash/VoiceStudio",
+    "slug": "debpalash__VoiceStudio",
+    "stars": 125778,
+    "language": "Python",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T05:44:34Z",
+    "html_url": "https://github.com/debpalash/VoiceStudio",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/action-contracts.yml",
+      ".github/workflows/action-pin-verify.yml",
+      ".github/workflows/android-play-internal.yml",
+      ".github/workflows/android-repository.yml",
+      ".github/workflows/aur-package.yml",
+      ".github/workflows/build-omnivoice-tts.yml",
+      ".github/workflows/cancel-closed-pr-runs.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/cla-backfill.yml",
+      ".github/workflows/cla-reminders.yml"
+    ],
+    "linter_configs": [
+      "Makefile",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 5170
+  },
+  {
+    "full_name": "microsoft/generative-ai-for-beginners",
+    "slug": "microsoft__generative-ai-for-beginners",
+    "stars": 125195,
+    "language": "Jupyter Notebook",
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T22:34:13Z",
+    "html_url": "https://github.com/microsoft/generative-ai-for-beginners",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/code-quality.yml",
+      ".github/workflows/curriculum-build-validation.yml",
+      ".github/workflows/lock.yml",
+      ".github/workflows/security.yml",
+      ".github/workflows/stale.yml",
+      ".github/workflows/validate-markdown.yml",
+      ".github/workflows/welcome-issue.yml",
+      ".github/workflows/welcome-pr.yml"
+    ],
+    "linter_configs": [
+      ".eslintrc.json",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 11225
+  },
+  {
+    "full_name": "pbakaus/impeccable",
+    "slug": "pbakaus__impeccable",
+    "stars": 125119,
+    "language": "Rust",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T04:20:52Z",
+    "html_url": "https://github.com/pbakaus/impeccable",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/promote.yml",
+      ".github/workflows/release-engine.yml",
+      ".github/workflows/release.yml",
+      ".github/workflows/sheriff.yml",
+      ".github/workflows/sync-generated-output.yml"
+    ],
+    "linter_configs": [
+      "biome.json",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 5258
+  },
+  {
+    "full_name": "electron/electron",
+    "slug": "electron__electron",
+    "stars": 124391,
+    "language": "C++",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T04:23:23Z",
+    "html_url": "https://github.com/electron/electron",
+    "instruction_files": [
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/apply-patches.yml",
+      ".github/workflows/archaeologist-dig.yml",
+      ".github/workflows/audit-branch-ci.yml",
+      ".github/workflows/benchmarks-history.yml",
+      ".github/workflows/benchmarks.yml",
+      ".github/workflows/branch-created.yml",
+      ".github/workflows/build-git-cache.yml",
+      ".github/workflows/build.yml",
+      ".github/workflows/check-nmv-version.yml",
+      ".github/workflows/clean-orphaned-cache-uploads.yml"
+    ],
+    "linter_configs": [
+      ".eslintrc.json",
+      ".husky",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": true,
+    "total_repo_files": 3177
+  },
+  {
+    "full_name": "addyosmani/agent-skills",
+    "slug": "addyosmani__agent-skills",
+    "stars": 124066,
+    "language": "JavaScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T05:46:19Z",
+    "html_url": "https://github.com/addyosmani/agent-skills",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/test-plugin-install.yml"
+    ],
+    "linter_configs": [
+      "package.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 290
+  },
+  {
+    "full_name": "nodejs/node",
+    "slug": "nodejs__node",
+    "stars": 123722,
+    "language": "JavaScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T02:27:15Z",
+    "html_url": "https://github.com/nodejs/node",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/author-ready-conflicts.yml",
+      ".github/workflows/auto-start-ci.yml",
+      ".github/workflows/benchmark.yml",
+      ".github/workflows/build-shared.yml",
+      ".github/workflows/build-tarball.yml",
+      ".github/workflows/close-stalled.yml",
+      ".github/workflows/codeql.yml",
+      ".github/workflows/comment-labeled.yml",
+      ".github/workflows/commit-lint.yml",
+      ".github/workflows/commit-queue.yml"
+    ],
+    "linter_configs": [
+      ".eslintrc.js",
+      ".flake8",
+      "Makefile",
+      "eslint.config.js",
+      "eslint.config.mjs",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 57369
+  },
+  {
+    "full_name": "browser-use/browser-use",
+    "slug": "browser-use__browser-use",
+    "stars": 123216,
+    "language": "Python",
+    "default_branch": "main",
+    "pushed_at": "2026-12-09T15:50:25Z",
+    "html_url": "https://github.com/browser-use/browser-use",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/claude.yml",
+      ".github/workflows/docker.yml",
+      ".github/workflows/install-script.yml",
+      ".github/workflows/lint.yml",
+      ".github/workflows/package.yaml",
+      ".github/workflows/publish.yml",
+      ".github/workflows/stale-bot.yml",
+      ".github/workflows/test.yaml"
+    ],
+    "linter_configs": [
+      ".pre-commit-config.yaml",
+      "pyproject.toml"
+    ],
+    "has_precommit": true,
+    "has_husky": false,
+    "total_repo_files": 148
+  },
+  {
+    "full_name": "rust-lang/rust",
+    "slug": "rust-lang__rust",
+    "stars": 122583,
+    "language": "Rust",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:24:51Z",
+    "html_url": "https://github.com/rust-lang/rust",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/ghcr.yml",
+      ".github/workflows/post-merge.yml"
+    ],
+    "linter_configs": [
+      ".clippy.toml",
+      ".eslintrc.js",
+      "clippy.toml",
+      "package.json",
+      "ruff.toml",
+      "rustfmt.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 65309
+  },
+  {
+    "full_name": "thedotmack/claude-mem",
+    "slug": "thedotmack__claude-mem",
+    "stars": 122533,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:04:13Z",
+    "html_url": "https://github.com/thedotmack/claude-mem",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/claude.yml",
+      ".github/workflows/close-tracked-issues.yml",
+      ".github/workflows/convert-feature-requests.yml",
+      ".github/workflows/deploy-install-scripts.yml",
+      ".github/workflows/imessage-mac-app.yml",
+      ".github/workflows/media-runtime.yml",
+      ".github/workflows/npm-publish.yml",
+      ".github/workflows/ods-native.yml",
+      ".github/workflows/prepare-release-bundles.yml"
+    ],
+    "linter_configs": [
+      "eslint.config.mjs",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 4583
+  },
+  {
+    "full_name": "immich-app/immich",
+    "slug": "immich-app__immich",
+    "stars": 121261,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T18:16:35Z",
+    "html_url": "https://github.com/immich-app/immich",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/auto-close.yml",
+      ".github/workflows/backport.yml",
+      ".github/workflows/build-mobile.yml",
+      ".github/workflows/cache-cleanup.yml",
+      ".github/workflows/check-openapi.yml",
+      ".github/workflows/cli.yml",
+      ".github/workflows/close-duplicates.yml",
+      ".github/workflows/codeql-analysis.yml",
+      ".github/workflows/docker.yml",
+      ".github/workflows/docs-build.yml"
+    ],
+    "linter_configs": [
+      "eslint.config.js",
+      "eslint.config.mjs",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 3792
+  },
+  {
+    "full_name": "paperclipai/paperclip",
+    "slug": "paperclipai__paperclip",
+    "stars": 120997,
+    "language": "TypeScript",
+    "default_branch": "master",
+    "pushed_at": "2026-12-11T05:47:30Z",
+    "html_url": "https://github.com/paperclipai/paperclip",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/agent-runtime-images.yml",
+      ".github/workflows/backup-checkpoint-qualification.yml",
+      ".github/workflows/canary-finalize.yml",
+      ".github/workflows/chat-catalog-testops-case.yml",
+      ".github/workflows/chat-catalog-testops.yml",
+      ".github/workflows/chat-feature-testops-retained-verification.yml",
+      ".github/workflows/ci-incremental-qualification.yml",
+      ".github/workflows/ci-profile.yml",
+      ".github/workflows/ci-release-qualification.yml",
+      ".github/workflows/ci-routing.yml"
+    ],
+    "linter_configs": [
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 17341
+  },
+  {
+    "full_name": "mrdoob/three.js",
+    "slug": "mrdoob__three.js",
+    "stars": 120859,
+    "language": "JavaScript",
+    "default_branch": "dev",
+    "pushed_at": "2026-12-10T12:52:03Z",
+    "html_url": "https://github.com/mrdoob/three.js",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/bot.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/codeql-code-scanning.yml",
+      ".github/workflows/protected-folders.yml",
+      ".github/workflows/read-size.yml",
+      ".github/workflows/report-e2e.yml",
+      ".github/workflows/report-size.yml"
+    ],
+    "linter_configs": [
+      "eslint.config.js",
+      "package.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 6119
+  },
+  {
+    "full_name": "supabase/supabase",
+    "slug": "supabase__supabase",
+    "stars": 115964,
+    "language": "TypeScript",
+    "default_branch": "master",
+    "pushed_at": "2026-12-11T06:29:18Z",
+    "html_url": "https://github.com/supabase/supabase",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/ai-tests.yml",
+      ".github/workflows/authorize-vercel-deploys.yml",
+      ".github/workflows/auto-label-issues.yml",
+      ".github/workflows/autofix_linters.yml",
+      ".github/workflows/avoid-typos.yml",
+      ".github/workflows/braintrust-evals.yml",
+      ".github/workflows/braintrust-preview-scorers-cleanup.yml",
+      ".github/workflows/braintrust-preview-scorers-deploy.yml",
+      ".github/workflows/braintrust-scorers-deploy.yml",
+      ".github/workflows/docs-a11y-scan.yml"
+    ],
+    "linter_configs": [
+      ".eslintrc.js",
+      ".eslintrc.json",
+      "Makefile",
+      "eslint.config.js",
+      "eslint.config.mjs",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 18545
+  },
+  {
+    "full_name": "microsoft/TypeScript",
+    "slug": "microsoft__TypeScript",
+    "stars": 112050,
+    "language": "Go",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T00:57:35Z",
+    "html_url": "https://github.com/microsoft/TypeScript",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/accept-baselines-fix-lints.yaml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/close-issues.yml",
+      ".github/workflows/codeql.yml",
+      ".github/workflows/copilot-setup-steps.yml",
+      ".github/workflows/pr-build.yml",
+      ".github/workflows/scorecard.yml",
+      ".github/workflows/tag-vscode-typescript.yml"
+    ],
+    "linter_configs": [
+      ".golangci.yml",
+      "eslint.config.mjs",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 69907
+  },
+  {
+    "full_name": "nexu-io/open-design",
+    "slug": "nexu-io__open-design",
+    "stars": 111876,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:14:16Z",
+    "html_url": "https://github.com/nexu-io/open-design",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/agent-pr-explore-sandbox.yml",
+      ".github/workflows/agent-pr-explore.lock.yml",
+      ".github/workflows/autofix.atom.yml",
+      ".github/workflows/backport-automerge.yml",
+      ".github/workflows/backport-label-guard.yml",
+      ".github/workflows/backport.yml",
+      ".github/workflows/bake-plugin-previews-automerge.yml",
+      ".github/workflows/bake-plugin-previews-gc.yml",
+      ".github/workflows/bake-plugin-previews-pr.yml",
+      ".github/workflows/bake-plugin-previews-release.yml"
+    ],
+    "linter_configs": [
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 14318
+  },
+  {
+    "full_name": "fatedier/frp",
+    "slug": "fatedier__frp",
+    "stars": 111160,
+    "language": "Go",
+    "default_branch": "dev",
+    "pushed_at": "2026-12-11T05:36:05Z",
+    "html_url": "https://github.com/fatedier/frp",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/build-and-push-image.yml",
+      ".github/workflows/golangci-lint.yml",
+      ".github/workflows/goreleaser.yml",
+      ".github/workflows/stale.yml"
+    ],
+    "linter_configs": [
+      ".golangci.yml",
+      "Makefile",
+      "eslint.config.js",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 561
+  },
+  {
+    "full_name": "axios/axios",
+    "slug": "axios__axios",
+    "stars": 109468,
+    "language": "JavaScript",
+    "default_branch": "v1.x",
+    "pushed_at": "2026-12-08T18:54:23Z",
+    "html_url": "https://github.com/axios/axios",
+    "instruction_files": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/bundle-size.yml",
+      ".github/workflows/lockfile-lint.yml",
+      ".github/workflows/moderator.yml",
+      ".github/workflows/publish.yml",
+      ".github/workflows/release-branch.yml",
+      ".github/workflows/run-ci.yml",
+      ".github/workflows/verify-build-reproducibility.yml",
+      ".github/workflows/zizmor.yml"
+    ],
+    "linter_configs": [
+      ".husky",
+      "eslint.config.js",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": true,
+    "total_repo_files": 536
+  },
+  {
+    "full_name": "denoland/deno",
+    "slug": "denoland__deno",
+    "stars": 109169,
+    "language": "Rust",
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T15:45:01Z",
+    "html_url": "https://github.com/denoland/deno",
+    "instruction_files": [
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/cargo_publish.generated.yml",
+      ".github/workflows/ci.generated.yml",
+      ".github/workflows/create_prerelease_tag.generated.yml",
+      ".github/workflows/ecosystem_compat_test.generated.yml",
+      ".github/workflows/node_compat_test.generated.yml",
+      ".github/workflows/npm_publish.generated.yml",
+      ".github/workflows/post_publish.generated.yml",
+      ".github/workflows/pr.generated.yml",
+      ".github/workflows/promote_to_release.generated.yml",
+      ".github/workflows/start_release.generated.yml"
+    ],
+    "linter_configs": [
+      "clippy.toml",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 14975
+  },
+  {
+    "full_name": "tt-a1i/archify",
+    "slug": "tt-a1i__archify",
+    "stars": 107591,
+    "language": "JavaScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T05:18:24Z",
+    "html_url": "https://github.com/tt-a1i/archify",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/contributor-cards.yml",
+      ".github/workflows/contributors.yml",
+      ".github/workflows/dsh.yml",
+      ".github/workflows/release.yml",
+      ".github/workflows/star-history.yml"
+    ],
+    "linter_configs": [
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 2371
+  },
+  {
+    "full_name": "ruvnet/RuView",
+    "slug": "ruvnet__RuView",
+    "stars": 106953,
+    "language": "Rust",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:19:27Z",
+    "html_url": "https://github.com/ruvnet/RuView",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/aether-arena-harness.yml",
+      ".github/workflows/bench-regression.yml",
+      ".github/workflows/bfi-research.yml",
+      ".github/workflows/bfld-mqtt-integration.yml",
+      ".github/workflows/cd.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/clone-tracking.yml",
+      ".github/workflows/cog-ha-matter-release.yml",
+      ".github/workflows/csi-data-policy.yml",
+      ".github/workflows/dashboard-a11y.yml"
+    ],
+    "linter_configs": [
+      ".eslintrc.js",
+      ".eslintrc.json",
+      "Makefile",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 4026
+  },
+  {
+    "full_name": "pytorch/pytorch",
+    "slug": "pytorch__pytorch",
+    "stars": 105988,
+    "language": "Python",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:24:32Z",
+    "html_url": "https://github.com/pytorch/pytorch",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/_binary-build-flash-attention-wheel-linux.yml",
+      ".github/workflows/_binary-build-flash-attention-wheel-windows.yml",
+      ".github/workflows/_binary-build-linux.yml",
+      ".github/workflows/_binary-test-linux.yml",
+      ".github/workflows/_binary-test-macos.yml",
+      ".github/workflows/_binary-test-rocm-linux.yml",
+      ".github/workflows/_binary-test-xpu-linux.yml",
+      ".github/workflows/_binary-upload-flash-attention-wheel.yml",
+      ".github/workflows/_binary-upload.yml",
+      ".github/workflows/_build-triton-wheel-linux.yml"
+    ],
+    "linter_configs": [
+      ".flake8",
+      "Makefile",
+      "mypy.ini",
+      "package.json",
+      "pyproject.toml"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 22384
+  },
+  {
+    "full_name": "microsoft/terminal",
+    "slug": "microsoft__terminal",
+    "stars": 105638,
+    "language": "C++",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T01:52:12Z",
+    "html_url": "https://github.com/microsoft/terminal",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/addToProject.yml",
+      ".github/workflows/build.yml",
+      ".github/workflows/health.yml",
+      ".github/workflows/spelling-workflow-run.yml",
+      ".github/workflows/spelling2.yml",
+      ".github/workflows/winget.yml"
+    ],
+    "linter_configs": [],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 3682
+  },
+  {
+    "full_name": "neovim/neovim",
+    "slug": "neovim__neovim",
+    "stars": 104370,
+    "language": "Vim Script",
+    "default_branch": "master",
+    "pushed_at": "2026-12-11T05:21:05Z",
+    "html_url": "https://github.com/neovim/neovim",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/backport.yml",
+      ".github/workflows/build.yml",
+      ".github/workflows/build_dummy.yml",
+      ".github/workflows/build_wasm.yml",
+      ".github/workflows/codeql.yml",
+      ".github/workflows/coverity.yml",
+      ".github/workflows/docs.yml",
+      ".github/workflows/labeler_issue.yml",
+      ".github/workflows/labeler_pr.yml",
+      ".github/workflows/lintcommit.yml"
+    ],
+    "linter_configs": [
+      "Makefile"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 3957
+  },
+  {
+    "full_name": "localsend/localsend",
+    "slug": "localsend__localsend",
+    "stars": 103273,
+    "language": "Dart",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T02:52:54Z",
+    "html_url": "https://github.com/localsend/localsend",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/build_android_apk.yml",
+      ".github/workflows/build_linux_appimage_arm64.yml",
+      ".github/workflows/build_linux_appimage_x64.yml",
+      ".github/workflows/build_linux_cli.yml",
+      ".github/workflows/build_linux_deb_arm64.yml",
+      ".github/workflows/build_linux_deb_x64.yml",
+      ".github/workflows/build_linux_rpm_x64.yml",
+      ".github/workflows/build_linux_tar_arm64.yml",
+      ".github/workflows/build_linux_tar_x64.yml",
+      ".github/workflows/build_windows_cli_exe.yml"
+    ],
+    "linter_configs": [],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 1064
+  },
+  {
+    "full_name": "microsoft/playwright",
+    "slug": "microsoft__playwright",
+    "stars": 102298,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T03:49:42Z",
+    "html_url": "https://github.com/microsoft/playwright",
+    "instruction_files": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/agent-review.yml",
+      ".github/workflows/agent-task.yml",
+      ".github/workflows/agent-triage.yml",
+      ".github/workflows/copilot-setup-steps.yml",
+      ".github/workflows/cq1-tests-secondary.yml",
+      ".github/workflows/daily-roll-chromium-tip-of-tree.yml",
+      ".github/workflows/daily-roll-chromium.yml",
+      ".github/workflows/daily-roll-deps.yml",
+      ".github/workflows/daily-roll-nodejs.yml",
+      ".github/workflows/daily-roll-stable-test-runner.yml"
+    ],
+    "linter_configs": [
+      "Makefile",
+      "eslint.config.mjs",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 3178
+  },
+  {
+    "full_name": "angular/angular",
+    "slug": "angular__angular",
+    "stars": 101679,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T20:41:59Z",
+    "html_url": "https://github.com/angular/angular",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/adev-preview-build.yml",
+      ".github/workflows/adev-preview-deploy.yml",
+      ".github/workflows/assistant-to-the-branch-manager.yml",
+      ".github/workflows/benchmark-compare.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/cross-repo-adev-docs.yml",
+      ".github/workflows/dev-infra.yml",
+      ".github/workflows/google-internal-tests.yml",
+      ".github/workflows/perf.yml",
+      ".github/workflows/pr.yml"
+    ],
+    "linter_configs": [
+      ".husky",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": true,
+    "total_repo_files": 11761
+  },
+  {
+    "full_name": "ant-design/ant-design",
+    "slug": "ant-design__ant-design",
+    "stars": 100542,
+    "language": "TypeScript",
+    "default_branch": "master",
+    "pushed_at": "2026-12-10T21:27:11Z",
+    "html_url": "https://github.com/ant-design/ant-design",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/discussion-open-check.yml",
+      ".github/workflows/issue-check-inactive.yml",
+      ".github/workflows/issue-close-require.yml",
+      ".github/workflows/issue-inactivity-reminder.yml",
+      ".github/workflows/issue-labeled.yml",
+      ".github/workflows/issue-open-check.yml",
+      ".github/workflows/issue-remove-inactive.yml",
+      ".github/workflows/issue-schedule.yml",
+      ".github/workflows/mock-project-build.yml",
+      ".github/workflows/pkg.pr.new.yml"
+    ],
+    "linter_configs": [
+      ".husky",
+      "biome.json",
+      "eslint.config.mjs",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": true,
+    "total_repo_files": 5079
+  },
+  {
+    "full_name": "mui/material-ui",
+    "slug": "mui__material-ui",
+    "stars": 99475,
+    "language": "JavaScript",
+    "default_branch": "master",
+    "pushed_at": "2026-12-11T06:01:33Z",
+    "html_url": "https://github.com/mui/material-ui",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/ahrefs-audit.yml",
+      ".github/workflows/check-if-pr-has-label.yml",
+      ".github/workflows/ci-check.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/claude-flake-fix.yml",
+      ".github/workflows/claude-review.yml",
+      ".github/workflows/claude-triage.yml",
+      ".github/workflows/closed-issue-message.yml",
+      ".github/workflows/codeql.yml",
+      ".github/workflows/create-cherry-pick-pr.yml"
+    ],
+    "linter_configs": [
+      "eslint.config.mjs",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 41711
+  },
+  {
+    "full_name": "vllm-project/vllm",
+    "slug": "vllm-project__vllm",
+    "stars": 98634,
+    "language": "Python",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:28:45Z",
+    "html_url": "https://github.com/vllm-project/vllm",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/_reusable-add-label-automerge.yml",
+      ".github/workflows/_reusable-notify-ci-authorized.yml",
+      ".github/workflows/_reusable-pre-commit.yml",
+      ".github/workflows/_reusable-record-ci-approval.yml",
+      ".github/workflows/_reusable-rocm-image-cache.yml",
+      ".github/workflows/_reusable-run-ci-command.yml",
+      ".github/workflows/add_label_automerge.yml",
+      ".github/workflows/buf.yml",
+      ".github/workflows/ci-command-tests.yml",
+      ".github/workflows/issue_autolabel.yml"
+    ],
+    "linter_configs": [
+      ".pre-commit-config.yaml",
+      "clippy.toml",
+      "pyproject.toml",
+      "rustfmt.toml"
+    ],
+    "has_precommit": true,
+    "has_husky": false,
+    "total_repo_files": 10481
+  },
+  {
+    "full_name": "Stirling-Tools/Stirling-PDF",
+    "slug": "Stirling-Tools__Stirling-PDF",
+    "stars": 98607,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T05:10:04Z",
+    "html_url": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/PR-Auto-Deploy-V2.yml",
+      ".github/workflows/PR-Demo-Comment-with-react.yml",
+      ".github/workflows/PR-Demo-cleanup-trigger.yml",
+      ".github/workflows/PR-Demo-cleanup.yml",
+      ".github/workflows/Saas-Dev-Deploy.yml",
+      ".github/workflows/_runner-pick.yml",
+      ".github/workflows/ai-engine.yml",
+      ".github/workflows/aur-publish.yml",
+      ".github/workflows/auto-labelerV2-trigger.yml",
+      ".github/workflows/auto-labelerV2.yml"
+    ],
+    "linter_configs": [
+      ".pre-commit-config.yaml",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": true,
+    "has_husky": false,
+    "total_repo_files": 9427
+  },
+  {
+    "full_name": "heygen-com/hyperframes",
+    "slug": "heygen-com__hyperframes",
+    "stars": 98472,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:26:15Z",
+    "html_url": "https://github.com/heygen-com/hyperframes",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/canary-sunset.yml",
+      ".github/workflows/catalog-previews.yml",
+      ".github/workflows/catalog-publish.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/codeql.yml",
+      ".github/workflows/comments.yml",
+      ".github/workflows/docs.yml",
+      ".github/workflows/fast-video-validation.yml",
+      ".github/workflows/lambda-arm64-image.yml",
+      ".github/workflows/lambda-handler-zip.yml"
+    ],
+    "linter_configs": [
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 11713
+  },
+  {
+    "full_name": "oven-sh/bun",
+    "slug": "oven-sh__bun",
+    "stars": 97428,
+    "language": "Rust",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:23:28Z",
+    "html_url": "https://github.com/oven-sh/bun",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/auto-assign-types.yml",
+      ".github/workflows/auto-label-claude-prs.yml",
+      ".github/workflows/bun-types.yml",
+      ".github/workflows/cancel-buildkite-on-pr-close.yml",
+      ".github/workflows/close-linked-issues.yml",
+      ".github/workflows/close-stale-robobun-prs.yml",
+      ".github/workflows/comment-cop.yml",
+      ".github/workflows/deploy-site.yml",
+      ".github/workflows/format.yml",
+      ".github/workflows/freebsd-smoke.yml"
+    ],
+    "linter_configs": [
+      ".eslintrc.cjs",
+      ".eslintrc.js",
+      ".eslintrc.json",
+      "Makefile",
+      "clippy.toml",
+      "eslint.config.mjs",
+      "package.json",
+      "rustfmt.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 103439
+  },
+  {
+    "full_name": "microsoft/Web-Dev-For-Beginners",
+    "slug": "microsoft__Web-Dev-For-Beginners",
+    "stars": 97307,
+    "language": "JavaScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T01:21:34Z",
+    "html_url": "https://github.com/microsoft/Web-Dev-For-Beginners",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/_lesson-ci.yml",
+      ".github/workflows/curriculum-build-validation.yml",
+      ".github/workflows/lesson-ci.yml",
+      ".github/workflows/links.yml",
+      ".github/workflows/lock.yml",
+      ".github/workflows/stale.yml"
+    ],
+    "linter_configs": [
+      "eslint.config.js",
+      "eslint.config.mjs",
+      "package.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 13909
+  },
+  {
+    "full_name": "Ebony-Vinyl/dsh-our-free-model",
+    "slug": "Ebony-Vinyl__dsh-our-free-model",
+    "stars": 96979,
+    "language": "JavaScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:27:11Z",
+    "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/build-macos.yml",
+      ".github/workflows/build-windows.yml",
+      ".github/workflows/prepare-release.yml",
+      ".github/workflows/release-sign.yml",
+      ".github/workflows/test.yml"
+    ],
+    "linter_configs": [
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 1322
+  },
+  {
+    "full_name": "zed-industries/zed",
+    "slug": "zed-industries__zed",
+    "stars": 96677,
+    "language": "Rust",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:30:06Z",
+    "html_url": "https://github.com/zed-industries/zed",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/add_commented_closed_issue_to_project.yml",
+      ".github/workflows/after_release.yml",
+      ".github/workflows/autofix_pr.yml",
+      ".github/workflows/bump_collab_staging.yml",
+      ".github/workflows/bump_patch_version.yml",
+      ".github/workflows/bump_zed_version.yml",
+      ".github/workflows/catch_blank_issues.yml",
+      ".github/workflows/cherry_pick.yml",
+      ".github/workflows/comment_on_potential_duplicate_issues.yml",
+      ".github/workflows/community_close_stale_issues.yml"
+    ],
+    "linter_configs": [
+      "clippy.toml",
+      "package.json",
+      "pyproject.toml",
+      "rustfmt.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 4017
+  },
+  {
+    "full_name": "nvm-sh/nvm",
+    "slug": "nvm-sh__nvm",
+    "stars": 96315,
+    "language": "Shell",
+    "default_branch": "master",
+    "pushed_at": "2026-12-11T00:37:51Z",
+    "html_url": "https://github.com/nvm-sh/nvm",
+    "instruction_files": [
+      "AGENTS.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/codeql-analysis.yml",
+      ".github/workflows/latest-npm.yml",
+      ".github/workflows/lint.yml",
+      ".github/workflows/nodejs-org.yml",
+      ".github/workflows/nvm-install-test.yml",
+      ".github/workflows/rebase.yml",
+      ".github/workflows/release.yml",
+      ".github/workflows/require-allow-edits.yml",
+      ".github/workflows/shellcheck.yml",
+      ".github/workflows/tests-alpine.yml"
+    ],
+    "linter_configs": [
+      "Makefile",
+      "package.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 668
+  },
+  {
+    "full_name": "pingdotgg/t3code",
+    "slug": "pingdotgg__t3code",
+    "stars": 96186,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:30:50Z",
+    "html_url": "https://github.com/pingdotgg/t3code",
+    "instruction_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 1,
+    "workflow_files": [
+      ".github/workflows/agent-context-budget.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/deploy-relay.yml",
+      ".github/workflows/desktop-macos-preview-publish.yml",
+      ".github/workflows/desktop-macos-preview.yml",
+      ".github/workflows/issue-labels.yml",
+      ".github/workflows/issue-vouch.yml",
+      ".github/workflows/mobile-android-apk.yml",
+      ".github/workflows/mobile-dev-client.yml",
+      ".github/workflows/mobile-eas-preview-build.yml"
+    ],
+    "linter_configs": [
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 35135
+  },
+  {
+    "full_name": "Egonex-AI/Understand-Anything",
+    "slug": "Egonex-AI__Understand-Anything",
+    "stars": 96139,
+    "language": "TypeScript",
+    "default_branch": "main",
+    "pushed_at": "2026-12-08T08:00:12Z",
+    "html_url": "https://github.com/Egonex-AI/Understand-Anything",
+    "instruction_files": [
+      "CLAUDE.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/deploy-homepage.yml"
+    ],
+    "linter_configs": [
+      "eslint.config.mjs",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 538
+  },
+  {
+    "full_name": "infiniflow/ragflow",
+    "slug": "infiniflow__ragflow",
+    "stars": 95433,
+    "language": "Go",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T06:26:40Z",
+    "html_url": "https://github.com/infiniflow/ragflow",
+    "instruction_files": [
+      "AGENTS.md",
+      ".github/copilot-instructions.md"
+    ],
+    "cursor_rules_dir_count": 0,
+    "workflow_files": [
+      ".github/workflows/release-python.yml",
+      ".github/workflows/release.yml",
+      ".github/workflows/sep-tests.yml",
+      ".github/workflows/serenedb.yml"
+    ],
+    "linter_configs": [
+      "Makefile",
+      "package.json",
+      "pyproject.toml",
+      "tsconfig.json"
+    ],
+    "has_precommit": false,
+    "has_husky": false,
+    "total_repo_files": 7068
+  }
+]
