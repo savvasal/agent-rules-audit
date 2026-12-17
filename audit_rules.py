@@ -9,6 +9,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+import statistics
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -95,6 +96,17 @@ CI_TYPECHECK_RE = re.compile(
     re.IGNORECASE,
 )
 
+CI_BUILD_RE = re.compile(
+    r"\b(?:npm run build|pnpm (?:run )?build|yarn build|bun run build|cargo build|"
+    r"go build|cmake\b|make build|task build|just build|gradlew build|mvn package|mvn compile|"
+    r"flutter build|zig build)\b",
+    re.IGNORECASE,
+)
+
+PATH_OR_CODE_RE = re.compile(
+    r"(?:`[^`]+`|[a-zA-Z0-9_.-]+/[a-zA-Z0-9_./-]+|\b[a-zA-Z0-9_.-]+\.(?:py|ts|tsx|js|jsx|rs|go|yml|yaml|json|toml|md|sh|c|cpp|h)\b)"
+)
+
 
 def read_if_exists(path: Path) -> str:
     if path.exists():
@@ -107,6 +119,104 @@ def count_wishful_signals(text: str) -> int:
     for pat in WISHFUL_PATTERNS:
         total += len(re.findall(pat, text, flags=re.IGNORECASE))
     return total
+
+
+def split_blocks(text: str) -> list[tuple[str, bool]]:
+    """Split markdown into logical blocks: (block_text, is_code_fence)."""
+    blocks: list[tuple[str, bool]] = []
+    lines = text.splitlines()
+    i = 0
+    buf: list[str] = []
+
+    def flush_buf() -> None:
+        if buf:
+            joined = "\n".join(buf).strip()
+            if joined:
+                blocks.append((joined, False))
+            buf.clear()
+
+    while i < len(lines):
+        line = lines[i]
+        stripped = line.strip()
+
+        if stripped.startswith("```"):
+            flush_buf()
+            fence_lines = [line]
+            i += 1
+            while i < len(lines):
+                fence_lines.append(lines[i])
+                if lines[i].strip().startswith("```"):
+                    i += 1
+                    break
+                i += 1
+            blocks.append(("\n".join(fence_lines), True))
+            continue
+
+        if not stripped:
+            flush_buf()
+            i += 1
+            continue
+
+        if stripped.startswith("#") or re.match(r"^(?:[-*+]|\d+\.)\s+", stripped):
+            flush_buf()
+            buf.append(line)
+            i += 1
+            while (
+                i < len(lines)
+                and lines[i].strip()
+                and not lines[i].strip().startswith(("#", "```"))
+                and not re.match(r"^(?:[-*+]|\d+\.)\s+", lines[i].strip())
+                and lines[i].startswith((" ", "\t"))
+            ):
+                buf.append(lines[i])
+                i += 1
+            flush_buf()
+            continue
+
+        buf.append(line)
+        i += 1
+
+    flush_buf()
+    return blocks
+
+
+def classify_blocks(
+    text: str,
+    ci_runs_tests: bool,
+    ci_runs_lint: bool,
+    ci_runs_typecheck: bool,
+    ci_runs_build: bool,
+    has_linter_config: bool,
+) -> tuple[int, int, int, float]:
+    """Return (backed_tokens, actionable_unverified_tokens, prose_tokens, backed_pct)."""
+    backed_chars = 0
+    actionable_chars = 0
+    prose_chars = 0
+
+    for block_text, is_code in split_blocks(text):
+        blen = len(block_text)
+        has_test = bool(TEST_CMD_RE.search(block_text))
+        has_lint = bool(LINT_CMD_RE.search(block_text))
+        has_type = bool(TYPECHECK_CMD_RE.search(block_text))
+        has_build = bool(BUILD_CMD_RE.search(block_text))
+
+        is_backed = (
+            (has_test and ci_runs_tests)
+            or (has_lint and (ci_runs_lint or has_linter_config))
+            or (has_type and ci_runs_typecheck)
+            or (has_build and ci_runs_build)
+        )
+
+        if is_backed:
+            backed_chars += blen
+        elif is_code or has_test or has_lint or has_type or has_build or PATH_OR_CODE_RE.search(block_text):
+            actionable_chars += blen
+        else:
+            prose_chars += blen
+
+    total_chars = backed_chars + actionable_chars + prose_chars
+    backed_pct = round((backed_chars / total_chars * 100), 1) if total_chars else 0.0
+    return round(backed_chars / 4), round(actionable_chars / 4), round(prose_chars / 4), backed_pct
 
 
 def analyze_repo(meta: dict) -> dict:
@@ -144,6 +254,8 @@ def analyze_repo(meta: dict) -> dict:
     # Deduplicated primary tokens (avoid double counting if CLAUDE.md is just a pointer)
     dedup_chars = agents_chars + (0 if claude_is_pointer else claude_chars) + cursor_chars
     est_tokens_dedup = round(dedup_chars / 4)
+    dedup_parts = [p for p in (agents_text, "" if claude_is_pointer else claude_text, cursor_text) if p]
+    dedup_text = "\n\n".join(dedup_parts)
 
     is_stub = dedup_chars < 100
 
@@ -167,6 +279,16 @@ def analyze_repo(meta: dict) -> dict:
     ci_runs_tests = bool(CI_TEST_RE.search(ci_text))
     ci_runs_lint = bool(CI_LINT_RE.search(ci_text)) or has_precommit_or_husky
     ci_runs_typecheck = bool(CI_TYPECHECK_RE.search(ci_text))
+    ci_runs_build = bool(CI_BUILD_RE.search(ci_text))
+
+    backed_tokens, actionable_unverified_tokens, prose_tokens, backed_token_pct = classify_blocks(
+        dedup_text,
+        ci_runs_tests=ci_runs_tests,
+        ci_runs_lint=ci_runs_lint,
+        ci_runs_typecheck=ci_runs_typecheck,
+        ci_runs_build=ci_runs_build,
+        has_linter_config=has_linter_config,
+    )
 
     wishful_only_no_cmd = (wishful_hits > 0) and (not has_any_verif_cmd) and (not is_stub)
     ci_backed_cmd = (
@@ -209,6 +331,10 @@ def analyze_repo(meta: dict) -> dict:
         "ci_runs_typecheck": int(ci_runs_typecheck),
         "ci_backed_cmd": int(ci_backed_cmd),
         "prompt_only_verif": int(prompt_only_verif),
+        "backed_tokens": backed_tokens,
+        "actionable_unverified_tokens": actionable_unverified_tokens,
+        "prose_tokens": prose_tokens,
+        "backed_token_pct": backed_token_pct,
         "cursor_rules_dir_count": meta.get("cursor_rules_dir_count", 0),
     }
 
@@ -255,6 +381,15 @@ def main() -> None:
     print(f"Has pre-commit or husky: {sum(r['has_precommit_or_husky'] for r in rows)}/{n} ({pct(sum(r['has_precommit_or_husky'] for r in rows), n)})")
     print(f"CI-backed verification cmd: {sum(r['ci_backed_cmd'] for r in rows)}/{n} ({pct(sum(r['ci_backed_cmd'] for r in rows), n)})")
     print(f"Prompt-only verification cmd (not matched in CI/linter config): {sum(r['prompt_only_verif'] for r in rows)}/{n} ({pct(sum(r['prompt_only_verif'] for r in rows), n)})")
+    median_backed_pct = statistics.median(r["backed_token_pct"] for r in rows)
+    total_dedup_tok = sum(r["est_tokens_dedup"] for r in rows)
+    total_backed_tok = sum(r["backed_tokens"] for r in rows)
+    zero_backed = sum(1 for r in rows if r["backed_tokens"] == 0)
+    print(
+        f"Externally backed token share: median={median_backed_pct:.1f}%, "
+        f"aggregate={pct(total_backed_tok, total_dedup_tok)} ({total_backed_tok}/{total_dedup_tok} tok), "
+        f"zero-backed={zero_backed}/{n} ({pct(zero_backed, n)})"
+    )
 
 
 if __name__ == "__main__":
