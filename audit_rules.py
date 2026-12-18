@@ -121,6 +121,36 @@ def count_wishful_signals(text: str) -> int:
     return total
 
 
+def classify_claude_pointer(claude_text: str, agents_chars: int) -> str:
+    """Classify a short CLAUDE.md pointer to AGENTS.md by Claude Code import behavior."""
+    if not (0 < len(claude_text) < 200 and agents_chars > 0):
+        return "none"
+    lowered = claude_text.lower()
+    if "agents.md" not in lowered and "@agents" not in lowered:
+        return "none"
+    # Claude Code skips @import parsing inside fenced code blocks and inline backticks.
+    no_fences = re.sub(r"```.*?```", " ", claude_text, flags=re.DOTALL)
+    no_code = re.sub(r"`[^`]*`", " ", no_fences)
+    if re.search(r"(?:^|[\s(])@agents(?:\.md)?\b", no_code, re.IGNORECASE):
+        return "at_import"
+    if re.search(r"@agents(?:\.md)?\b", claude_text, re.IGNORECASE):
+        return "backticked_at"
+    return "prose_pointer"
+
+
+def extract_commands(text: str) -> set[str]:
+    """Extract normalized verification commands from a single instruction file."""
+    if not text:
+        return set()
+    cmds: set[str] = set()
+    for regex in (TEST_CMD_RE, LINT_CMD_RE, TYPECHECK_CMD_RE, BUILD_CMD_RE):
+        for match in regex.findall(text):
+            norm = " ".join(match.lstrip("`").lower().split())
+            if norm:
+                cmds.add(norm)
+    return cmds
+
+
 def split_blocks(text: str) -> list[tuple[str, bool]]:
     """Split markdown into logical blocks: (block_text, is_code_fence)."""
     blocks: list[tuple[str, bool]] = []
@@ -238,10 +268,17 @@ def analyze_repo(meta: dict) -> dict:
     cursor_chars = len(cursor_text)
     copilot_chars = len(copilot_text)
 
-    claude_is_pointer = (
-        0 < claude_chars < 200
-        and agents_chars > 0
-        and ("agents.md" in claude_text.lower() or "@agents" in claude_text.lower())
+    claude_pointer_type = classify_claude_pointer(claude_text, agents_chars)
+    claude_is_pointer = claude_pointer_type != "none"
+
+    agents_cmds = extract_commands(agents_text)
+    claude_cmds = set() if claude_is_pointer else extract_commands(claude_text)
+    copilot_cmds = extract_commands(copilot_text)
+    non_empty_cmd_sets = [s for s in (agents_cmds, claude_cmds, copilot_cmds) if s]
+    parallel_cmd_drift = (
+        len({frozenset(s) for s in non_empty_cmd_sets}) > 1
+        if len(non_empty_cmd_sets) >= 2
+        else False
     )
 
     combined_parts = [t for t in (agents_text, claude_text, cursor_text) if t]
@@ -306,6 +343,8 @@ def analyze_repo(meta: dict) -> dict:
         "has_claude_md": int(claude_chars > 0),
         "has_copilot_md": int(copilot_chars > 0),
         "claude_is_pointer": int(claude_is_pointer),
+        "claude_pointer_type": claude_pointer_type,
+        "parallel_cmd_drift": int(parallel_cmd_drift),
         "is_stub": int(is_stub),
         "agents_md_chars": agents_chars,
         "claude_md_chars": claude_chars,
@@ -368,6 +407,10 @@ def main() -> None:
     print(f"Over 2,000 tokens (~8KB): {sum(r['est_tokens_dedup'] >= 2000 for r in rows)}/{n} ({pct(sum(r['est_tokens_dedup'] >= 2000 for r in rows), n)})")
     print(f"Over 5,000 tokens (~20KB): {sum(r['est_tokens_dedup'] >= 5000 for r in rows)}/{n} ({pct(sum(r['est_tokens_dedup'] >= 5000 for r in rows), n)})")
     print(f"CLAUDE.md pointer to AGENTS.md: {sum(r['claude_is_pointer'] for r in rows)}/{sum(r['has_claude_md'] for r in rows)}")
+    for ptype in ("at_import", "backticked_at", "prose_pointer"):
+        pcount = sum(r["claude_pointer_type"] == ptype for r in rows)
+        print(f"  - {ptype}: {pcount}")
+    print(f"Parallel instruction command drift: {sum(r['parallel_cmd_drift'] for r in rows)}/{n}")
     print(f"Stub (<100 chars): {sum(r['is_stub'] for r in rows)}/{n}")
     print(f"Wishful style signals >= 1: {sum(r['wishful_style_hits'] > 0 for r in rows)}/{n} ({pct(sum(r['wishful_style_hits'] > 0 for r in rows), n)})")
     print(f"Has any concrete verif cmd (test/lint/type/build): {sum(r['has_any_verif_cmd'] for r in rows)}/{n} ({pct(sum(r['has_any_verif_cmd'] for r in rows), n)})")
@@ -390,6 +433,16 @@ def main() -> None:
         f"aggregate={pct(total_backed_tok, total_dedup_tok)} ({total_backed_tok}/{total_dedup_tok} tok), "
         f"zero-backed={zero_backed}/{n} ({pct(zero_backed, n)})"
     )
+    for label, hook_val in (("With local hooks", 1), ("Without local hooks", 0)):
+        sub = [r for r in rows if r["has_precommit_or_husky"] == hook_val]
+        sub_toks = [r["est_tokens_dedup"] for r in sub]
+        sub_lines = [r["total_lines"] for r in sub]
+        sub_wish = sum(r["wishful_style_hits"] > 0 for r in sub)
+        print(
+            f"{label} (n={len(sub)}): median_tokens={statistics.median(sub_toks):.0f}, "
+            f"median_lines={statistics.median(sub_lines):.0f}, max_tokens={max(sub_toks)}, "
+            f"wishful_style={sub_wish}/{len(sub)} ({pct(sub_wish, len(sub))})"
+        )
 
 
 if __name__ == "__main__":
