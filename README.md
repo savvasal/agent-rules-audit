@@ -4,6 +4,8 @@ Empirical audit of **80** active, high-star public GitHub code repositories (`95
 
 **Full write-up:** [Auditing 80 AGENTS.md and CLAUDE.md Files](https://savvas.alexandrou.eu/2026/12/13/auditing-80-agent-instruction-files/?utm_source=github&utm_medium=readme&utm_campaign=agent-rules-audit)
 
+> **Follow-up (`2026-12-21`):** See [`skills-audit/`](skills-audit/README.md) for the companion audit of **25** trending agent skills repositories (`1,578` `SKILL.md` files) seeded from `r/SkillsForAgents`.
+
 ## Scope & Selection Criteria
 - **Source:** GitHub Repository Search API (`stars:>1000 pushed:>2026-06-01`, sorted by stars descending across 6 pages = `523` active code repositories).
 - **Exclusions:**

@@ -1,0 +1,26 @@
+repo,quadrant,category,stars,forks,stars_per_fork,language,clean_skill_md_count,excluded_fixture_skill_md,median_tokens,max_tokens,frontmatter_pct,allowed_tools_pct,runnable_cmd_pct,universal_imperative_pct,progressive_disclosure_pct,has_evals_dir,workflow_count,script_count,test_file_count,has_agents_md,has_claude_md,has_copilot_instructions
+janestreet/agent_skills,Dominating,Learning,20970,1454,14.4,,1,0,1306,1306,100,0,0,0,0,False,0,0,0,False,False,False
+heygen-com/hyperframes,Dominating,Writing,111236,10409,10.7,TypeScript,29,1,1438,9694,100,0,72,100,79,True,30,6474,3432,True,True,False
+elementalsouls/Claude-BugHunter,Dominating,DevOps,40033,3672,10.9,Python,88,0,4382,23320,100,0,86,85,10,True,9,201,145,False,False,False
+nexu-io/openmotion,Dominating,Marketing,20503,2059,10.0,TypeScript,432,0,764,21947,100,0,9,63,28,False,17,4299,831,True,True,False
+DietrichGebert/ponytail,Dominating,Prompting,217415,12817,17.0,JavaScript,14,0,857,2084,100,0,14,71,0,True,2,71,30,True,False,True
+obsidianmd/obsidian-skills,Dominating,Knowledge,59474,4125,14.4,Shell,7,0,1758,4574,100,0,71,86,43,False,2,2,0,False,False,False
+konlu/story-studio,Hidden Gems,Developer Tooling,1827,369,5.0,Python,1,0,1580,1580,100,0,100,0,100,False,0,25,7,False,False,False
+LottieFiles/motion-design-skill,Hidden Gems,Design,4843,388,12.5,,1,0,3347,3347,100,0,0,100,0,False,0,0,0,False,False,False
+AgriciDaniel/claude-youtube,Hidden Gems,Marketing,1107,213,5.2,Python,1,0,3108,3108,100,100,0,100,100,False,0,10,0,False,True,False
+google-gemini/gemini-skills,Hidden Gems,Software Engineering,7508,743,10.1,Python,6,0,5909,10859,100,0,100,100,83,False,0,4,1,False,False,False
+caru-ini/stack-diagram,Hidden Gems,Diagramming,3356,189,17.8,TypeScript,1,0,7455,7455,100,0,100,100,100,False,2,99,24,True,False,False
+N-tongxue/norman-skill,Hidden Gems,Developer Tooling,1223,79,15.5,,8,0,997,3265,100,0,62,50,50,False,0,0,0,False,False,False
+greensock/gsap-skills,Sleeping Giants,Agent Orchestration,20231,1361,14.9,,8,0,2827,5369,100,0,50,100,0,False,0,6,0,True,True,True
+mattpocock/skills,Sleeping Giants,Software Engineering,354119,30011,11.8,Shell,39,0,1027,3152,100,0,23,67,10,False,4,8,2,True,False,False
+obra/superpowers,Sleeping Giants,Software Engineering,341486,30380,11.2,Shell,15,0,2378,4966,100,0,67,100,33,False,0,79,63,True,False,False
+openai/skills,Sleeping Giants,Skill Management,30600,2197,13.9,Python,44,0,1764,9322,100,0,68,70,75,True,0,62,7,False,False,False
+garrytan/gstack,Sleeping Giants,Testing,145189,21485,6.8,TypeScript,75,2,3326,19541,100,91,83,99,39,True,32,3596,2466,True,True,False
+github/awesome-copilot,Sleeping Giants,Prompting,42304,5617,7.5,JavaScript,497,0,1768,73092,100,2,46,82,41,True,56,769,180,True,True,True
+huggingface/skills,Sleeping Giants,Data,11543,835,13.8,Python,28,0,1442,7493,100,0,75,86,46,True,7,44,3,True,False,False
+labarba/sciwrite,Quiet Corner,Writing,1252,145,8.6,Python,1,0,5422,5422,100,0,100,100,100,True,1,3,0,False,False,False
+supabase/agent-skills,Quiet Corner,Databases,3263,310,10.5,TypeScript,2,0,2188,3568,100,0,50,100,100,False,2,3,2,True,True,False
+assafkip/claudemy,Quiet Corner,Learning,755,91,8.3,Python,1,0,2579,2579,100,0,100,100,100,False,1,6,1,False,False,False
+langchain-ai/langchain-skills,Quiet Corner,Software Engineering,1405,120,11.7,Python,31,0,190,4898,94,0,90,16,10,True,5,36,12,False,False,False
+microsoft/skills,Quiet Corner,DevOps,3363,395,8.5,TypeScript,216,0,2235,16958,100,0,79,90,54,True,4,302,313,True,False,True
+BuilderIO/skills,Quiet Corner,Developer Tooling,4720,239,19.7,JavaScript,32,0,937,8367,100,0,47,88,19,False,3,3,1,False,False,False
